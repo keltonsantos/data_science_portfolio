@@ -12,7 +12,7 @@
   weight = 20
 
 [[main]]
-  name = "Writing"
+  name = "Blog"
   pageRef = "blog"
   weight = 30
 

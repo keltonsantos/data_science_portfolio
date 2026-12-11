@@ -5,12 +5,11 @@ description: "A Tableau case study of 605 NBA players, framed as an entry-level 
 summary: "A Tableau case study of 605 NBA players, framed as an entry-level data analyst interview with the Utah Jazz."
 tags: ["Tableau", "Sports Analytics", "Data Visualization"]
 projectType: "Tableau"
-showTableOfContents: true
+showTableOfContents: false
 ---
 
 {{< facts role="Data analyst" tools="Tableau" data="605 rows × 30 columns" date="January 2023" >}}
 
-![NBA 2021/22 season Tableau story](feature-home.png)
 
 ## Problem
 

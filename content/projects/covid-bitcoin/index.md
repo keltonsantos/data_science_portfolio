@@ -10,7 +10,6 @@ showTableOfContents: false
 
 {{< facts tools="Flourish" data="Daily data, Jan 2020 – Sep 2022" date="January 2023" >}}
 
-![Line chart comparing Covid-19 daily cases with Bitcoin prices](feature-chart.png)
 
 ## Overview
 

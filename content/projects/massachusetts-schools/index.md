@@ -5,12 +5,11 @@ description: "A Tableau report for a school board: which Massachusetts schools s
 summary: "A Tableau report for a school board: which Massachusetts schools struggle most, which lead in math, and whether class size affects college attendance."
 tags: ["Tableau", "Education", "Data Visualization"]
 projectType: "Tableau"
-showTableOfContents: true
+showTableOfContents: false
 ---
 
 {{< facts role="Data analyst" tools="Tableau Public" data="1,861 schools · 953,859 students" date="January 2023" >}}
 
-![Tableau dashboard of Massachusetts school data](feature-dashboard.png)
 
 ## Problem
 

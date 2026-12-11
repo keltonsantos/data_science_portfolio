@@ -4,7 +4,7 @@ date: 2026-03-15
 description: "An end-to-end NLP system for classifying product reviews using transformers and FastAPI."
 summary: "An end-to-end NLP system for classifying product reviews using transformers and FastAPI."
 tags: ["NLP", "Python", "HuggingFace", "FastAPI", "Docker"]
-showTableOfContents: true
+showTableOfContents: false
 projectType: "NLP · Deployment"
 # Hidden until the repo, demo link and results are real.
 draft: true

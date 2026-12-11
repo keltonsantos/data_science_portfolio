@@ -5,7 +5,7 @@ description: "One sentence: what you did and with what data."
 projectType: "EDA"            # shown above the title on cards, e.g. "NLP · Deployment"
 tags: []
 featured: false        # true = the big card on the homepage (only one at a time)
-showTableOfContents: true
+showTableOfContents: false
 draft: true
 ---
 

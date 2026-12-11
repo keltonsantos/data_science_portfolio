@@ -142,3 +142,8 @@ code, pre, kbd { font-family: var(--pf-font-mono); }
 .pf-takeaway { background: var(--pf-accent-soft); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
 .pf-takeaway span { display: block; font-family: var(--pf-font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--pf-accent-ink); margin-bottom: 0.35rem; }
 .pf-takeaway p { margin: 0 !important; font-size: 1.1rem; font-weight: 500; }
+
+/* ---------------- Project pages: full width ---------------- */
+.pf-wide { max-width: 100%; }
+.prose.pf-wide { max-width: 100%; }
+.pf-wide.prose img, .pf-wide .prose img, .pf-wide img { max-width: 100%; height: auto; }

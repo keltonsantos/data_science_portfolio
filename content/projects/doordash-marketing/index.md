@@ -10,7 +10,6 @@ showTableOfContents: false
 
 {{< facts role="Data analyst" tools="Excel" date="December 2022" >}}
 
-![Excel dashboard of DoorDash marketing data](feature-dashboard.png)
 
 ## Overview
 

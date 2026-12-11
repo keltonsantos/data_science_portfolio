@@ -147,3 +147,17 @@ code, pre, kbd { font-family: var(--pf-font-mono); }
 .pf-wide { max-width: 100%; }
 .prose.pf-wide { max-width: 100%; }
 .pf-wide.prose img, .pf-wide .prose img, .pf-wide img { max-width: 100%; height: auto; }
+
+/* ---------------- Figures in project pages ----------------
+   Charts read best at about the width of the text column (~720px):
+   wide enough to read the labels, small enough to see the whole
+   chart without scrolling. Click a figure to open it full size. */
+.pf-figure { max-width: 720px; margin: 2rem auto; }
+.pf-figure a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--pf-line); background: #fff; cursor: zoom-in; transition: border-color .15s; }
+.pf-figure a:hover { border-color: var(--pf-accent); }
+.pf-figure img { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; margin: 0; }
+.pf-figure figcaption { margin-top: 0.6rem; font-size: 0.875rem; line-height: 1.5; color: var(--pf-muted); text-align: center; }
+
+/* Cover image at the top of a project page */
+.pf-cover { max-width: 900px; margin: 0 auto 1rem; }
+.pf-cover img { width: 100%; height: auto; max-height: 440px; object-fit: contain; }

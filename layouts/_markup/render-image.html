@@ -1,0 +1,40 @@
+{{- /*
+  Figures in page content:
+  - capped at a readable width and centred (see .pf-figure in custom.css)
+  - responsive WebP sizes so phones download small files
+  - click to open the full-size original in a new tab
+  - caption from the image title, or the alt text if there is no title
+*/ -}}
+{{- $url := urls.Parse .Destination -}}
+{{- $alt := .PlainText -}}
+{{- $caption := .Title | default .PlainText -}}
+{{- $img := .Page.Resources.GetMatch $url.Path -}}
+<figure class="pf-figure not-prose">
+{{- with $img -}}
+  {{- if eq .MediaType.SubType "gif" -}}
+    <a href="{{ .RelPermalink }}" target="_blank" rel="noopener"><img src="{{ .RelPermalink }}" alt="{{ $alt }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" decoding="async"></a>
+  {{- else -}}
+    {{- $widths := slice 480 760 1140 -}}
+    {{- $srcset := slice -}}
+    {{- $fallback := . -}}
+    {{- range $widths -}}
+      {{- if le . $img.Width -}}
+        {{- $r := $img.Resize (printf "%dx webp q82" .) -}}
+        {{- $srcset = $srcset | append (printf "%s %dw" $r.RelPermalink .) -}}
+        {{- if eq . 760 }}{{ $fallback = $r }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if not $srcset -}}
+      {{- $r := $img.Resize (printf "%dx webp q82" $img.Width) -}}
+      {{- $srcset = slice (printf "%s %dw" $r.RelPermalink $img.Width) -}}
+      {{- $fallback = $r -}}
+    {{- end -}}
+    <a href="{{ .RelPermalink }}" target="_blank" rel="noopener" title="Open full size">
+      <img src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="(min-width: 780px) 720px, 100vw" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+    </a>
+  {{- end -}}
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- end -}}
+{{- with $caption }}<figcaption>{{ . }}</figcaption>{{ end -}}
+</figure>

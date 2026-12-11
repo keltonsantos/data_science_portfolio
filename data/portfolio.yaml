@@ -1,0 +1,52 @@
+# Homepage and Research page content.
+# Edit this file to change what the homepage shows — no template changes needed.
+
+hero:
+  eyebrow: "Data Scientist · ML Engineer · PhD candidate, ISEG Lisbon"
+  title: "I build end-to-end ML systems, and study the economics behind the data."
+  lead: "From exploratory analysis and forecasting to models deployed on AWS. Interested in NLP, computer vision, econometrics and responsible AI. Based in Praia, Cabo Verde."
+
+focus:
+  - title: "Machine learning"
+    text: "Deep learning, NLP and computer vision with PyTorch."
+  - title: "Econometrics & forecasting"
+    text: "Time series and statistical modelling for economic data."
+  - title: "MLOps on AWS"
+    text: "Training, deploying and monitoring models with SageMaker."
+
+# Smaller projects that live only on GitHub (no case-study page yet).
+# Projects with their own page in content/projects/ are listed automatically.
+github_projects:
+  - kind: "MLOps · Deployment"
+    title: "Image Classification Workflow on SageMaker"
+    text: "A bicycle-vs-motorcycle classifier deployed on SageMaker, wired into an event-driven app with Lambda and Step Functions."
+    stack: "Python · SageMaker · Lambda · Step Functions"
+    url: "https://github.com/keltonsantos/ML-SageMaker-AWS-Deployment"
+  - kind: "AutoML · Regression"
+    title: "Bike Sharing Demand"
+    text: "Predicting bike-rental demand with AutoGluon, iterating on features and hyperparameters."
+    stack: "Python · AutoGluon · AWS"
+    url: "https://github.com/keltonsantos/bike_sharing_demand_autogluon"
+  - kind: "Computer vision"
+    title: "Flower Image Classifier"
+    text: "Transfer learning in PyTorch, packaged as a command-line app for training and prediction."
+    stack: "Python · PyTorch"
+    url: "https://github.com/keltonsantos/Image-Classifier-Deep-Learning-Pytorch"
+  - kind: "Computer vision"
+    title: "Dog Breed Identifier"
+    text: "Comparing pretrained CNN architectures for identifying dog breeds from photos."
+    stack: "Python · PyTorch"
+    url: "https://github.com/keltonsantos/Image-Classifier-to-Identify-Dog-Breeds"
+
+# Shown on the homepage and on /research/. Add a `url` to link an item.
+research:
+  - title: "Forecasting inflation in Cabo Verde"
+    meta: "Econometrics class paper · ISEG Lisbon"
+  - title: "PhD thesis (in progress)"
+    meta: "PhD in Applied Mathematics to Economics and Management · ISEG Lisbon"
+    url: "https://github.com/keltonsantos/bookdown-thesis"
+    linkText: "Source on GitHub"
+
+contact:
+  title: "Open to research collaborations and data science roles."
+  text: "I usually reply within 2–3 business days."

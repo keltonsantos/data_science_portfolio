@@ -1,0 +1,138 @@
+{{/* Custom homepage. Text lives in data/portfolio.yaml; projects come from content/projects/. */}}
+{{ $d := hugo.Data.portfolio }}
+{{ $cv := "resume/cv_kelton_santos.pdf" | relURL }}
+{{ $email := "keltongarciasantos@gmail.com" }}
+
+<div class="pf not-prose">
+
+  {{/* Hero */}}
+  <section class="pf-hero" aria-labelledby="pf-title">
+    <div class="pf-hero-text">
+      <p class="pf-eyebrow">{{ $d.hero.eyebrow }}</p>
+      <h1 id="pf-title" class="pf-h1">{{ $d.hero.title }}</h1>
+      <p class="pf-lead">{{ $d.hero.lead }}</p>
+      <div class="pf-actions">
+        <a class="pf-btn pf-btn-primary" href="#work">See my work</a>
+        <a class="pf-btn pf-btn-ghost" href="{{ $cv }}" target="_blank" rel="noopener">Download CV</a>
+      </div>
+      <div class="pf-links">
+        <a href="https://github.com/keltonsantos">GitHub</a>
+        <a href="https://www.linkedin.com/in/keltongarciasantos/">LinkedIn</a>
+        <a href="mailto:{{ $email }}">{{ $email }}</a>
+      </div>
+    </div>
+    {{ with site.Language.Params.Author.image }}
+      {{ with resources.Get . }}
+        {{ $img := .Fill "640x640 webp q85" }}
+        <div class="pf-hero-photo">
+          <img src="{{ $img.RelPermalink }}" width="320" height="320" alt="Portrait of {{ site.Language.Params.Author.name }}">
+        </div>
+      {{ end }}
+    {{ end }}
+  </section>
+
+  {{/* Focus areas */}}
+  <section class="pf-focus" aria-label="Focus areas">
+    {{ range $i, $f := $d.focus }}
+      <div class="pf-focus-item">
+        <span class="pf-mono">{{ printf "%02d" (add $i 1) }}</span>
+        <strong>{{ $f.title }}</strong>
+        <span class="pf-muted">{{ $f.text }}</span>
+      </div>
+    {{ end }}
+  </section>
+
+  {{/* Projects */}}
+  {{ $projects := where (where site.RegularPages "Section" "projects") "Draft" false }}
+  {{ $featured := where $projects "Params.featured" true }}
+  {{ $others := complement $featured $projects }}
+  <section id="work" class="pf-section">
+    <div class="pf-section-head">
+      <div>
+        <p class="pf-eyebrow">Selected work</p>
+        <h2 class="pf-h2">Projects</h2>
+      </div>
+      <a class="pf-more" href="{{ "projects/" | relLangURL }}">All projects →</a>
+    </div>
+
+    {{ range first 1 $featured }}
+      {{ $cover := .Resources.GetMatch (.Params.feature | default "*cover*") }}
+      <a class="pf-featured" href="{{ .RelPermalink }}">
+        {{ with $cover }}
+          {{ $c := .Fit "900x900 webp q85" }}
+          <div class="pf-featured-img"><img src="{{ $c.RelPermalink }}" alt="{{ $.Params.featureAlt | default "" }}" loading="lazy"></div>
+        {{ end }}
+        <div class="pf-featured-body">
+          <span class="pf-mono">Featured · {{ .Params.projectType | default "Project" }} · {{ .Date.Format "2006" }}</span>
+          <h3 class="pf-h3-lg">{{ .Title }}</h3>
+          <p class="pf-muted">{{ .Description }}</p>
+          {{ with .Params.tags }}
+            <div class="pf-tags">{{ range first 4 . }}<span class="pf-tag">{{ . }}</span>{{ end }}</div>
+          {{ end }}
+          <span class="pf-cta">Read the case study →</span>
+        </div>
+      </a>
+    {{ end }}
+
+    <div class="pf-grid">
+      {{ range $others }}
+        <a class="pf-card" href="{{ .RelPermalink }}">
+          <span class="pf-mono">{{ .Params.projectType | default "Project" }}</span>
+          <h3 class="pf-h3">{{ .Title }}</h3>
+          <p class="pf-muted pf-grow">{{ .Description }}</p>
+          {{ with .Params.tags }}<span class="pf-stack">{{ delimit (first 4 .) " · " }}</span>{{ end }}
+        </a>
+      {{ end }}
+      {{ range $d.github_projects }}
+        <a class="pf-card" href="{{ .url }}">
+          <span class="pf-mono">{{ .kind }} · GitHub</span>
+          <h3 class="pf-h3">{{ .title }}</h3>
+          <p class="pf-muted pf-grow">{{ .text }}</p>
+          <span class="pf-stack">{{ .stack }}</span>
+        </a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{/* Research + Writing */}}
+  {{ $posts := where (where site.RegularPages "Section" "blog") "Draft" false }}
+  <section class="pf-section pf-two">
+    <div id="research" class="pf-col">
+      <p class="pf-eyebrow">Research</p>
+      <h2 class="pf-h2-sm"><a href="{{ "research/" | relLangURL }}">Papers &amp; thesis</a></h2>
+      {{ range $d.research }}
+        <div class="pf-row">
+          <strong>{{ .title }}</strong>
+          <span class="pf-muted">{{ .meta }}</span>
+          {{ $label := .linkText | default "Read more" }}
+          {{ with .url }}<a href="{{ . }}">{{ $label }}</a>{{ end }}
+        </div>
+      {{ end }}
+    </div>
+    {{ with $posts }}
+      <div id="writing" class="pf-col">
+        <p class="pf-eyebrow">Writing</p>
+        <h2 class="pf-h2-sm"><a href="{{ "blog/" | relLangURL }}">Latest posts</a></h2>
+        {{ range first 3 . }}
+          <a class="pf-row pf-row-link" href="{{ .RelPermalink }}">
+            <strong>{{ .Title }}</strong>
+            <span class="pf-muted">{{ .Description }} · {{ .Date.Format "January 2006" }}</span>
+          </a>
+        {{ end }}
+      </div>
+    {{ end }}
+  </section>
+
+  {{/* Contact band */}}
+  <section class="pf-contact" aria-labelledby="pf-contact-title">
+    <div>
+      <h2 id="pf-contact-title" class="pf-h2">{{ $d.contact.title }}</h2>
+      <p>{{ $d.contact.text }}</p>
+    </div>
+    <div class="pf-actions">
+      <a class="pf-btn pf-btn-light" href="mailto:{{ $email }}">Email me</a>
+      <a class="pf-btn pf-btn-outline-light" href="{{ $cv }}" target="_blank" rel="noopener">Download CV (PDF)</a>
+    </div>
+  </section>
+
+</div>

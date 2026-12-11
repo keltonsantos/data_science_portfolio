@@ -1,0 +1,8 @@
+{{/* Case-study facts row.
+     Usage: {{< facts role="Data analyst" tools="Python, Pandas" data="737,453 rows" date="Nov 2023" >}} */}}
+<dl class="pf-facts not-prose">
+  {{ with .Get "role" }}<div><dt>Role</dt><dd>{{ . }}</dd></div>{{ end }}
+  {{ with .Get "tools" }}<div><dt>Tools</dt><dd>{{ . }}</dd></div>{{ end }}
+  {{ with .Get "data" }}<div><dt>Data</dt><dd>{{ . }}</dd></div>{{ end }}
+  {{ with .Get "date" }}<div><dt>Date</dt><dd>{{ . }}</dd></div>{{ end }}
+</dl>

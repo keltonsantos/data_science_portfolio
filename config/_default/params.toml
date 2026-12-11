@@ -1,4 +1,4 @@
-colorScheme = "sapphire"
+colorScheme = "atlantic"
 defaultAppearance = "light"
 autoSwitchAppearance = true
 
@@ -6,13 +6,13 @@ enableSearch = true
 enableCodeCopy = true
 
 [homepage]
-  layout = "profile"
+  layout = "portfolio"
   showRecent = true
   showRecentItems = 6
 
 [author]
   name = "Kelton Santos"
-  headline = "Machine Learning Engineer · Data Scientist"
+  headline = "Data Scientist · ML Engineer · PhD candidate, ISEG Lisbon"
   bio = "I build end-to-end ML systems and share what I learn. Interested in NLP, computer vision, and responsible AI. Based in Praia, Cabo Verde."
   image = "img.jpg"
   links = [
@@ -32,3 +32,6 @@ enableCodeCopy = true
 [list]
   showSummary = true
   groupByYear = true
+
+[header]
+  layout = "hybrid"   # full menu on desktop, hamburger menu on phones

@@ -24,7 +24,7 @@
         </div>
       {{ end }}
       {{ with $feature }}
-        <div class="prose pf-wide">
+        <div class="prose pf-wide pf-cover">
           {{ $altText := $.Params.featureAlt | default $.Params.coverAlt | default "" }}
           {{ $class := "mb-6 rounded-md" }}
           {{ $webp := $.Page.Site.Params.enableImageWebp | default true }}

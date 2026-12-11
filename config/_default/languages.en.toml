@@ -9,13 +9,13 @@ copyright = "&copy; 2026 Kelton Santos"
 [params]
   dateFormat = "2 January 2006"
 
-  mainSections = ["samples"]
-  description = "A powerful, lightweight theme for Hugo built with Tailwind CSS."
+  mainSections = ["projects", "blog"]
+  description = "Kelton Santos — data scientist and ML engineer. Projects in machine learning, econometrics and MLOps."
 
 [params.author]
   name = "Kelton Santos"
   image = "img.jpg"
-  headline = "Machine Learning Engineer · Data Scientist"
+  headline = "Data Scientist · ML Engineer · PhD candidate, ISEG Lisbon"
   bio = "I build end-to-end ML systems and share what I learn. Interested in NLP, computer vision, and responsible AI. Based in Praia, Cabo Verde."
   links = [
     { github = "https://github.com/keltonsantos" },

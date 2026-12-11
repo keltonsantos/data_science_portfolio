@@ -2,6 +2,9 @@
 title: "Publications"
 description: "Research papers and academic work."
 layout: "simple"
+# Hidden: these entries are template examples with no real links.
+# Real research items now live in data/portfolio.yaml and show on /research/.
+draft: true
 ---
 
 ## Conference Papers

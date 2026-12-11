@@ -4,9 +4,13 @@ date: 2023-11-10
 description: "Exploratory data analysis of a flotation plant process to investigate iron concentrate quality and silica levels using Python and Pandas."
 tags: ["Python", "Pandas", "Seaborn", "EDA", "Manufacturing", "Data Visualization"]
 showTableOfContents: true
-#showSummary: false
+featured: true
+projectType: "EDA"
+featureAlt: "Pair plot of % iron concentrate, % silica concentrate, ore pulp pH and flotation column 05 level"
 
 ---
+
+{{< facts role="Data analyst" tools="Python, Pandas, Seaborn" data="737,453 rows × 24 columns" date="November 2023" >}}
 
 ## Overview
 
@@ -83,6 +87,8 @@ for col in important_cols[1:]:
 ---
 
 ## Key findings
+
+{{< takeaway >}}The key variables were only weakly correlated during the anomaly window, so the drop in iron-concentrate quality looks isolated rather than a systemic process shift.{{< /takeaway >}}
 
 - The correlation matrix showed **low correlation** among the key variables during the anomaly window — ruling out a systemic process shift
 - Line charts revealed the specific time windows where % Iron Concentrate deviated from normal operating range

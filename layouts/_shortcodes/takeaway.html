@@ -1,0 +1,6 @@
+{{/* Highlighted key finding.
+     Usage: {{< takeaway >}}Silica rose while iron fell after 14:00.{{< /takeaway >}} */}}
+<div class="pf-takeaway not-prose">
+  <span>{{ .Get "label" | default "Key takeaway" }}</span>
+  <p>{{ .Inner | markdownify }}</p>
+</div>

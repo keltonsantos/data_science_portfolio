@@ -1,3 +1,4 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+{{/* Fonts are self-hosted in static/fonts (SIL Open Font License): faster, and no visitor data goes to Google.
+     Source Serif 4 for headings, DM Sans for text, DM Mono for small labels. @font-face rules are in assets/css/custom.css. */}}
+<link rel="preload" href="{{ "fonts/source-serif-4.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/dm-sans.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>

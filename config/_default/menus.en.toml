@@ -2,7 +2,7 @@
 # Shown in the header. Ordered by weight (lowest first).
 
 [[main]]
-  name = "Work"
+  name = "Projects"
   pageRef = "projects"
   weight = 10
 

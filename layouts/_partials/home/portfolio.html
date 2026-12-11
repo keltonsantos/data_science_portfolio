@@ -75,7 +75,7 @@
     {{ end }}
 
     <div class="pf-grid">
-      {{ range $others }}
+      {{ range first 4 $others }}
         <a class="pf-card" href="{{ .RelPermalink }}">
           <span class="pf-mono">{{ .Params.projectType | default "Project" }}</span>
           <h3 class="pf-h3">{{ .Title }}</h3>

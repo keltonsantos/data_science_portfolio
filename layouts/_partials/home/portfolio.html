@@ -21,14 +21,6 @@
         <a href="mailto:{{ $email }}">{{ $email }}</a>
       </div>
     </div>
-    {{ with site.Language.Params.Author.image }}
-      {{ with resources.Get . }}
-        {{ $img := .Fill "640x640 webp q85" }}
-        <div class="pf-hero-photo">
-          <img src="{{ $img.RelPermalink }}" width="320" height="320" alt="Portrait of {{ site.Language.Params.Author.name }}">
-        </div>
-      {{ end }}
-    {{ end }}
   </section>
 
   {{/* Focus areas */}}
@@ -76,7 +68,9 @@
 
     <div class="pf-grid">
       {{ range first 4 $others }}
+        {{ $pic := .Resources.GetMatch (.Params.feature | default "*feature*") | default (.Resources.GetMatch "*cover*") }}
         <a class="pf-card" href="{{ .RelPermalink }}">
+          {{ with $pic }}{{ $t := .Resize "760x webp q80" }}<img class="pf-card-img" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">{{ end }}
           <span class="pf-mono">{{ .Params.projectType | default "Project" }}</span>
           <h3 class="pf-h3">{{ .Title }}</h3>
           <p class="pf-muted pf-grow">{{ .Description }}</p>
@@ -85,6 +79,7 @@
       {{ end }}
       {{ range $d.github_projects }}
         <a class="pf-card" href="{{ .url }}">
+          {{ with .image }}{{ with resources.Get . }}{{ $t := .Resize "760x webp q80" }}<img class="pf-card-img" src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">{{ end }}{{ end }}
           <span class="pf-mono">{{ .kind }} · GitHub</span>
           <h3 class="pf-h3">{{ .title }}</h3>
           <p class="pf-muted pf-grow">{{ .text }}</p>

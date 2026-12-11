@@ -16,27 +16,32 @@ focus:
 
 # Smaller projects that live only on GitHub (no case-study page yet).
 # Projects with their own page in content/projects/ are listed automatically.
+# image: a picture in assets/images/projects/ shown at the top of the card.
 github_projects:
   - kind: "MLOps · Deployment"
     title: "Image Classification Workflow on SageMaker"
     text: "A bicycle-vs-motorcycle classifier deployed on SageMaker, wired into an event-driven app with Lambda and Step Functions."
     stack: "Python · SageMaker · Lambda · Step Functions"
     url: "https://github.com/keltonsantos/ML-SageMaker-AWS-Deployment"
+    image: "images/projects/sagemaker-workflow.png"
   - kind: "AutoML · Regression"
     title: "Bike Sharing Demand"
     text: "Predicting bike-rental demand with AutoGluon, iterating on features and hyperparameters."
     stack: "Python · AutoGluon · AWS"
     url: "https://github.com/keltonsantos/bike_sharing_demand_autogluon"
+    image: "images/projects/bike-sharing.png"
   - kind: "Computer vision"
     title: "Flower Image Classifier"
     text: "Transfer learning in PyTorch, packaged as a command-line app for training and prediction."
     stack: "Python · PyTorch"
     url: "https://github.com/keltonsantos/Image-Classifier-Deep-Learning-Pytorch"
+    image: "images/projects/flower-classifier.png"
   - kind: "Computer vision"
     title: "Dog Breed Identifier"
     text: "Comparing pretrained CNN architectures for identifying dog breeds from photos."
     stack: "Python · PyTorch"
     url: "https://github.com/keltonsantos/Image-Classifier-to-Identify-Dog-Breeds"
+    image: "images/projects/dog-breeds.jpg"
 
 # Shown on the homepage and on /research/. Add a `url` to link an item.
 research:

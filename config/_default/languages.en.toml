@@ -10,13 +10,13 @@ copyright = "&copy; 2026 Kelton Santos"
   dateFormat = "2 January 2006"
 
   mainSections = ["projects", "blog"]
-  description = "Kelton Santos — data scientist and ML engineer. Projects in machine learning, econometrics and MLOps."
+  description = "Kelton Santos — economist with a background in mathematics and data science. Projects in econometrics, data analysis and machine learning applied to economics."
 
 [params.author]
   name = "Kelton Santos"
   image = "img.jpg"
-  headline = "Data Scientist · ML Engineer · PhD candidate, ISEG Lisbon"
-  bio = "I build end-to-end ML systems and share what I learn. Interested in NLP, computer vision, and responsible AI. Based in Praia, Cabo Verde."
+  headline = "Economics · Mathematics · Data Science · PhD candidate, ISEG Lisbon"
+  bio = "Economist with a background in mathematics and data science, interested in applying machine learning to economics. PhD candidate at ISEG Lisbon. Based in Praia, Cabo Verde."
   links = [
     { github = "https://github.com/keltonsantos" },
     { linkedin = "https://www.linkedin.com/in/keltongarciasantos/" },

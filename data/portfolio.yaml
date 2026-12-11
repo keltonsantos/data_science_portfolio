@@ -2,17 +2,17 @@
 # Edit this file to change what the homepage shows — no template changes needed.
 
 hero:
-  eyebrow: "Data Scientist · ML Engineer · PhD candidate, ISEG Lisbon"
-  title: "I build end-to-end ML systems, and study the economics behind the data."
-  lead: "From exploratory analysis and forecasting to models deployed on AWS. Interested in NLP, computer vision, econometrics and responsible AI. Based in Praia, Cabo Verde."
+  eyebrow: "Economics · Mathematics · Data Science · PhD candidate, ISEG Lisbon"
+  title: "Applying machine learning to economic questions."
+  lead: "I'm an economist with a background in mathematics and data science, doing a PhD in Applied Mathematics to Economics and Management at ISEG Lisbon. I'm interested in how machine learning can improve economic analysis and forecasting. Based in Praia, Cabo Verde."
 
 focus:
-  - title: "Machine learning"
-    text: "Deep learning, NLP and computer vision with PyTorch."
   - title: "Econometrics & forecasting"
     text: "Time series and statistical modelling for economic data."
-  - title: "MLOps on AWS"
-    text: "Training, deploying and monitoring models with SageMaker."
+  - title: "Machine learning for economics"
+    text: "Applying ML methods to economic analysis and prediction."
+  - title: "Data analysis & visualisation"
+    text: "Turning data into insight with Python, SQL and Tableau."
 
 # Smaller projects that live only on GitHub (no case-study page yet).
 # Projects with their own page in content/projects/ are listed automatically.

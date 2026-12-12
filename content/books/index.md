@@ -1,7 +1,15 @@
 ---
 title: "Books & Resources"
-description: "Books, courses, and resources I recommend for learning ML and Data Science."
+description: "Online courses I have completed, plus books and tools I recommend."
 layout: "simple"
+---
+
+## Online courses I've completed
+
+Grouped by topic. Each links to the course page.
+
+{{< courses >}}
+
 ---
 
 ## Books
@@ -34,7 +42,7 @@ Linear algebra, calculus, and probability for ML practitioners.
 
 ---
 
-## Online Courses
+## Other courses I recommend
 
 - [fast.ai — Practical Deep Learning](https://www.fast.ai/) — free, project-first approach
 - [CS229 Stanford — Machine Learning](https://cs229.stanford.edu/) — free lecture notes

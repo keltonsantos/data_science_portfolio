@@ -1,0 +1,75 @@
+# Online courses I have completed, grouped for the Books & Resources page.
+# Each course: title, provider, year (optional), text (one or two sentences), url.
+
+- group: "Economics & Econometrics"
+  courses:
+    - title: "Macroeconomic Diagnostics (MDSx)"
+      provider: "International Monetary Fund"
+      year: 2023
+      text: "Practical tools for assessing a country's macroeconomic situation: the state of the economy, the stance of fiscal and monetary policy, and financial stability, worked through a case study."
+      url: "https://www.imf.org/en/capacity-development/training/icdtc/courses/mdsx"
+    - title: "Projecting Public Debt: The Public Debt Dynamics Tool (DDTx)"
+      provider: "International Monetary Fund"
+      year: 2023
+      text: "How to project public debt under baseline and stress scenarios with the IMF's Excel-based Debt Dynamics Tool, including fan charts and the fiscal adjustment needed to reach a debt target."
+      url: "https://www.imf.org/en/capacity-development/training/icdtc/courses/ddtx"
+    - title: "Debt Sustainability Framework for Low Income Countries (LIC DSFx)"
+      provider: "International Monetary Fund & World Bank"
+      year: 2023
+      text: "How the joint World Bank–IMF framework assesses debt-carrying capacity and the risk of debt distress, and how to read its outputs in IMF and World Bank reports."
+      url: "https://www.imf.org/en/capacity-development/training/icdtc/courses/lic-dsfx"
+    - title: "Government Finance Statistics (GFSx)"
+      provider: "International Monetary Fund"
+      year: 2023
+      text: "The GFSM 2014 framework for compiling fiscal statistics: public sector coverage, accounting rules, debt and balance sheets, and how GFS is used in fiscal policy."
+      url: "https://www.imf.org/en/capacity-development/training/icdtc/courses/gfsx"
+    - title: "External Debt Statistics (EDSx)"
+      provider: "International Monetary Fund"
+      year: 2023
+      text: "International standards for compiling and presenting external debt statistics, with an introduction to debt sustainability analysis."
+      url: "https://www.imf.org/en/capacity-development/training/icdtc/courses/edsx"
+    - title: "Impact Evaluation Methods with Applications in Low- and Middle-Income Countries"
+      provider: "Georgetown University & World Bank (edX)"
+      year: 2024
+      text: "Experimental and statistical tools for measuring whether policies work: randomized controlled trials, quasi-experimental methods and regression-based impact estimates."
+      url: "https://www.edx.org/learn/economics/georgetown-university-impact-evaluation-methods-with-applications-in-low-and-middle-income-countries"
+    - title: "Time Series Analysis with Python"
+      provider: "365 Data Science"
+      year: 2022
+      text: "Time series forecasting in Python, from the theory to popular models such as ARIMA, ARCH and GARCH."
+      url: "https://365datascience.com/courses/time-series-analysis-with-python"
+
+- group: "Machine Learning & Data Science"
+  courses:
+    - title: "Machine Learning Specialization"
+      provider: "DeepLearning.AI & Stanford Online (Coursera)"
+      year: 2023
+      text: "Andrew Ng's three-course program covering supervised learning, advanced algorithms such as neural networks and tree ensembles, and unsupervised learning, recommender systems and reinforcement learning."
+      url: "https://www.coursera.org/specializations/machine-learning-introduction"
+    - title: "AWS Machine Learning Fundamentals"
+      provider: "Udacity, with AWS"
+      year: 2024
+      text: "Machine learning on Amazon SageMaker, from exploratory analysis to training and deploying models such as XGBoost and AutoGluon. My Bike Sharing Demand project comes from this course."
+      url: "https://www.udacity.com/course/introduction-to-machine-learning--cd0385"
+    - title: "AI Programming with Python"
+      provider: "Udacity (Nanodegree)"
+      year: 2024
+      text: "Python, NumPy, pandas, Matplotlib, PyTorch and the linear algebra behind neural networks. My Dog Breed Identifier and Flower Image Classifier projects come from this program."
+      url: "https://www.udacity.com/course/ai-programming-python-nanodegree--nd089"
+    - title: "Data Analytics Accelerator"
+      provider: "Data Career Jumpstart"
+      year: 2023
+      text: "A project-based data analytics bootcamp by Avery Smith covering Excel, SQL, Tableau and Python. Several projects on this site were built during it."
+      url: "https://go.datacareerjumpstart.com/daa"
+    - title: "The Complete Data Visualization Course with Python, R, Tableau, and Excel"
+      provider: "365 Data Science"
+      year: 2022
+      text: "How to choose the right chart and build professional visualizations in four tools, chart type by chart type."
+      url: "https://365datascience.com/courses/the-complete-data-visualization-course-with-python-r-tableau-and-excel/"
+
+- group: "General"
+  courses:
+    - title: "Introduction to Programming with MATLAB"
+      provider: "Vanderbilt University (Coursera)"
+      text: "Fundamental programming concepts — variables, control structures, functions and data types — taught in MATLAB."
+      url: "https://www.coursera.org/learn/matlab"

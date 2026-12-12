@@ -1,0 +1,9 @@
+{{- /* Tool badges with a generic icon. Context: a list of tool names. */ -}}
+{{- with . -}}
+<ul class="pf-tools" aria-label="Tools">
+  {{- range . -}}
+  {{- $icon := index hugo.Data.tool_icons . | default "tool" -}}
+  <li class="pf-tool">{{ partial "tool-icon.html" $icon }}<span>{{ . }}</span></li>
+  {{- end -}}
+</ul>
+{{- end -}}

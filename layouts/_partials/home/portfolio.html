@@ -58,9 +58,7 @@
           <span class="pf-mono">Featured · {{ .Params.projectType | default "Project" }} · {{ .Date.Format "2006" }}</span>
           <h3 class="pf-h3-lg">{{ .Title }}</h3>
           <p class="pf-muted">{{ .Description }}</p>
-          {{ with .Params.tags }}
-            <div class="pf-tags">{{ range first 4 . }}<span class="pf-tag">{{ . }}</span>{{ end }}</div>
-          {{ end }}
+          {{ partial "tool-badges.html" .Params.tools }}
           <span class="pf-cta">Read the case study →</span>
         </div>
       </a>
@@ -74,7 +72,7 @@
           <span class="pf-mono">{{ .Params.projectType | default "Project" }}</span>
           <h3 class="pf-h3">{{ .Title }}</h3>
           <p class="pf-muted pf-grow">{{ .Description }}</p>
-          {{ with .Params.tags }}<span class="pf-stack">{{ delimit (first 4 .) " · " }}</span>{{ end }}
+          {{ partial "tool-badges.html" .Params.tools }}
         </a>
       {{ end }}
       {{ range $d.github_projects }}
@@ -83,7 +81,7 @@
           <span class="pf-mono">{{ .kind }} · GitHub</span>
           <h3 class="pf-h3">{{ .title }}</h3>
           <p class="pf-muted pf-grow">{{ .text }}</p>
-          <span class="pf-stack">{{ .stack }}</span>
+          {{ partial "tool-badges.html" .tools }}
         </a>
       {{ end }}
     </div>

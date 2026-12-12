@@ -4,6 +4,7 @@ date: 2023-01-11
 description: "A Tableau case study of 605 NBA players, framed as an entry-level data analyst interview with the Utah Jazz."
 summary: "A Tableau case study of 605 NBA players, framed as an entry-level data analyst interview with the Utah Jazz."
 tags: ["Tableau", "Sports Analytics", "Data Visualization"]
+tools: ["Tableau"]
 projectType: "Tableau"
 showTableOfContents: false
 ---

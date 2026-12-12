@@ -4,6 +4,7 @@ date: 2023-01-06
 description: "A Tableau report for a school board: which Massachusetts schools struggle most, which lead in math, and whether class size affects college attendance."
 summary: "A Tableau report for a school board: which Massachusetts schools struggle most, which lead in math, and whether class size affects college attendance."
 tags: ["Tableau", "Education", "Data Visualization"]
+tools: ["Tableau"]
 projectType: "Tableau"
 showTableOfContents: false
 ---

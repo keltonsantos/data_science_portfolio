@@ -189,3 +189,13 @@ header nav a, header nav .font-medium, header .font-medium, header .font-bold { 
 .pf-links a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; }
 .pf-ico { display: inline-flex; width: 1.15em; height: 1.15em; flex: none; }
 .pf-ico svg { width: 100%; height: 100%; fill: currentColor; }
+
+/* Tool badges on project cards (generic icons, not brand logos) */
+.pf-tools { display: flex; flex-wrap: wrap; gap: 0.45rem; list-style: none; margin: 0; padding: 0; }
+.pf-tool {
+  display: inline-flex; align-items: center; gap: 0.35rem; margin: 0;
+  padding: 0.22rem 0.6rem 0.22rem 0.5rem; border-radius: 999px;
+  background: var(--pf-accent-soft); color: var(--pf-accent-ink);
+  font-size: 0.8rem; font-weight: 500; line-height: 1.3;
+}
+.pf-tool svg { width: 0.95rem; height: 0.95rem; flex: none; }

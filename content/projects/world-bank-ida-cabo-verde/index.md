@@ -4,6 +4,7 @@ date: 2023-01-07
 description: "SQL and Tableau analysis of 1.12 million rows of IDA credits and grants: the biggest debtors, and what Cabo Verde has borrowed and repaid."
 summary: "SQL and Tableau analysis of 1.12 million rows of IDA credits and grants: the biggest debtors, and what Cabo Verde has borrowed and repaid."
 tags: ["SQL", "Tableau", "Development Finance", "Cabo Verde", "Data Visualization"]
+tools: ["SQL", "Tableau"]
 projectType: "SQL · Tableau"
 showTableOfContents: false
 ---

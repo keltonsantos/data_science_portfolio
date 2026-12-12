@@ -1,0 +1,18 @@
+# Which generic icon each tool badge uses (icons are in layouts/_partials/tool-icon.html).
+# Tools not listed here get the "tool" icon.
+Python: code
+Pandas: table
+Seaborn: chart
+SQL: database
+Tableau: chart
+Flourish: linechart
+Excel: table
+AWS: cloud
+SageMaker: cloud
+Lambda: cloud
+Step Functions: flow
+AutoGluon: network
+PyTorch: network
+Hugging Face: network
+FastAPI: code
+Docker: box

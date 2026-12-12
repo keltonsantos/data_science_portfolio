@@ -4,6 +4,7 @@ date: 2022-12-13
 description: "An Excel dashboard exploring food-delivery marketing data, with example analyses for a marketing team."
 summary: "An Excel dashboard exploring food-delivery marketing data, with example analyses for a marketing team."
 tags: ["Excel", "Marketing", "Dashboard"]
+tools: ["Excel"]
 projectType: "Excel"
 showTableOfContents: false
 ---

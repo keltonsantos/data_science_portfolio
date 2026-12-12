@@ -1,0 +1,20 @@
+{{- /* Online courses, grouped. Data: data/courses.yaml. Usage: {{< courses >}} */ -}}
+<div class="pf not-prose pf-courses">
+{{- range hugo.Data.courses }}
+  <section class="pf-course-group">
+    <h3 class="pf-course-group-title">{{ .group }}</h3>
+    <div class="pf-course-list">
+    {{- range .courses }}
+      <article class="pf-course">
+        <div class="pf-course-head">
+          <h4><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></h4>
+          <span class="pf-mono">{{ .provider }}{{ with .year }} · {{ . }}{{ end }}</span>
+        </div>
+        <p>{{ .text }}</p>
+        <a class="pf-course-link" href="{{ .url }}" target="_blank" rel="noopener">View course →</a>
+      </article>
+    {{- end }}
+    </div>
+  </section>
+{{- end }}
+</div>

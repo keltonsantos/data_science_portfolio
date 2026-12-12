@@ -22,6 +22,11 @@
   weight = 40
 
 [[main]]
+  name = "Books & Resources"
+  pageRef = "books"
+  weight = 45
+
+[[main]]
   name = "CV"
   url = "/resume/cv_kelton_santos.pdf"
   weight = 50
@@ -35,11 +40,6 @@
   name = "Contact"
   pageRef = "contact"
   weight = 10
-
-[[footer]]
-  name = "Books & resources"
-  pageRef = "books"
-  weight = 20
 
 [[footer]]
   name = "GitHub"

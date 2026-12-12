@@ -86,7 +86,7 @@ code, pre, kbd { font-family: var(--pf-font-mono); }
 .pf-btn-outline-light { border: 1px solid rgb(var(--color-neutral-500)); color: rgb(var(--color-neutral-50)); }
 .pf-btn-outline-light:hover { border-color: rgb(var(--color-neutral-50)); }
 
-.pf-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.95rem; font-weight: 500; }
+.pf-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.75rem; font-size: 0.95rem; font-weight: 500; }
 .pf-links a, .pf-more, .pf-row a, .pf-cta { color: var(--pf-accent); }
 .pf-links a:hover, .pf-more:hover, .pf-row a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -174,8 +174,8 @@ code, pre, kbd { font-family: var(--pf-font-mono); }
 .pf-cover { max-width: 900px; margin: 0 auto 1rem; }
 .pf-cover img { width: 100%; height: auto; max-height: 440px; object-fit: contain; }
 
-/* Lighter header menu to match the thin type */
-header nav a, header nav .font-medium, header .font-medium, header .font-bold { font-weight: 400; }
+/* Bold menu links */
+header nav a, header nav .font-medium, header .font-medium, header .font-bold { font-weight: 600; }
 
 /* Picture at the top of each project card */
 .pf-card { overflow: hidden; }
@@ -184,3 +184,8 @@ header nav a, header nav .font-medium, header .font-medium, header .font-bold { 
   aspect-ratio: 16 / 9; height: auto; object-fit: cover; object-position: top left;
   background: rgb(var(--color-neutral-100)); border-bottom: 1px solid var(--pf-line);
 }
+
+/* Icons in the contact links (GitHub, LinkedIn, email) */
+.pf-links a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; }
+.pf-ico { display: inline-flex; width: 1.15em; height: 1.15em; flex: none; }
+.pf-ico svg { width: 100%; height: 100%; fill: currentColor; }

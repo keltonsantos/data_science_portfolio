@@ -8,9 +8,9 @@ I'm always happy to connect — whether it's about collaboration, research, job 
 
 ## Reach me at
 
-- **Email:** [keltongarciasantos@gmail.com](mailto:keltongarciasantos@gmail.com)
-- **GitHub:** [github.com/keltonsantos](https://github.com/keltonsantos)
-- **LinkedIn:** [linkedin.com/in/keltongarciasantos](https://www.linkedin.com/in/keltongarciasantos/)
+- {{< icon "email" >}} **Email:** [keltongarciasantos@gmail.com](mailto:keltongarciasantos@gmail.com)
+- {{< icon "github" >}} **GitHub:** [github.com/keltonsantos](https://github.com/keltonsantos)
+- {{< icon "linkedin" >}} **LinkedIn:** [linkedin.com/in/keltongarciasantos](https://www.linkedin.com/in/keltongarciasantos/)
 
 ## Response time
 

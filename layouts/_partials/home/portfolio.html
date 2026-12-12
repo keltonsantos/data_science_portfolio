@@ -16,9 +16,9 @@
         <a class="pf-btn pf-btn-ghost" href="{{ $cv }}" target="_blank" rel="noopener">Download CV</a>
       </div>
       <div class="pf-links">
-        <a href="https://github.com/keltonsantos">GitHub</a>
-        <a href="https://www.linkedin.com/in/keltongarciasantos/">LinkedIn</a>
-        <a href="mailto:{{ $email }}">{{ $email }}</a>
+        <a href="https://github.com/keltonsantos"><span class="pf-ico" aria-hidden="true">{{ (resources.Get "icons/github.svg").Content | safeHTML }}</span>GitHub</a>
+        <a href="https://www.linkedin.com/in/keltongarciasantos/"><span class="pf-ico" aria-hidden="true">{{ (resources.Get "icons/linkedin.svg").Content | safeHTML }}</span>LinkedIn</a>
+        <a href="mailto:{{ $email }}"><span class="pf-ico" aria-hidden="true">{{ (resources.Get "icons/email.svg").Content | safeHTML }}</span>{{ $email }}</a>
       </div>
     </div>
   </section>

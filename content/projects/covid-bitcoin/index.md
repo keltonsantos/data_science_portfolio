@@ -4,6 +4,7 @@ date: 2023-01-26
 description: "A line chart race in Flourish comparing daily Covid-19 cases with Bitcoin prices from January 2020 to September 2022."
 summary: "A line chart race in Flourish comparing daily Covid-19 cases with Bitcoin prices from January 2020 to September 2022."
 tags: ["Flourish", "Data Visualization", "Time Series"]
+tools: ["Flourish"]
 projectType: "Flourish"
 showTableOfContents: false
 ---
